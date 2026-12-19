@@ -13,7 +13,7 @@ name: convex-restore-test
 
 services:
   postgres:
-    image: postgres@sha256:67f41722b7a8cbdb868a44a4995c846eddfdc2973bccb291ce937dce88ad5675
+    image: postgres@sha256:f8f9045d6c44914ba11f543c384de341695e210d2af440c6b82a409de20a80c6
     container_name: convex-restore-test-db
     restart: 'no'
     environment:
